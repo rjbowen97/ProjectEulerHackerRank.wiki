@@ -1,4 +1,10 @@
 # Problem #196: Prime Triplets 
+
+## Progress Log  
+* Figured out the starting number of the row is the prefix sum of that row number + 1.  
+  * So, implemented an O(n) prefix sum algorithm to calculate a target row's start number
+
+## Challenge  
 Build a triangle from all positive integers in the following way:  
 1  
 2  3  

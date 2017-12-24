@@ -1,9 +1,10 @@
-Build a triangle from all positive integers in the following way:
-1
-2  3
-4  5  6
-7  8  9  10
-11 12 13 14 15
+# Problem #196: Prime Triplets 
+Build a triangle from all positive integers in the following way:  
+1  
+2  3  
+4  5  6  
+7  8  9  10  
+11 12 13 14 15  
 ...
 
 Each positive integer has up to eight neighbors in the triangle.
